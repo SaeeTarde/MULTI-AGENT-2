@@ -166,6 +166,7 @@ examples/index_store.json
 .role_memory_data
 *~$*
 workspace/*
+workspace_run2_attempt2_backup/*
 tmp
 metagpt/roles/idea_agent.py
 .aider*
